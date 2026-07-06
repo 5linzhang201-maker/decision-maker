@@ -485,4 +485,170 @@ textarea:focus {
     .brand-badge {
         font-size: 11px;
     }
+}/* =========================
+   常用模板区域
+========================= */
+
+.template-section {
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    margin-bottom: 12px;
+    padding: 0 3px;
+}
+
+.section-heading span {
+    color: #5e566d;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.section-heading small {
+    color: #9a92a6;
+    font-size: 12px;
+}
+
+.template-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 11px;
+}
+
+.template-button {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    width: 100%;
+    margin: 0;
+    padding: 13px;
+
+    text-align: left;
+
+    color: #4f475d;
+    background: rgba(255, 255, 255, 0.6);
+
+    border: 1px solid rgba(116, 89, 217, 0.13);
+    border-radius: 15px;
+
+    font-family: inherit;
+
+    box-shadow:
+        0 7px 18px rgba(62, 48, 95, 0.06),
+        inset 0 1px 0 rgba(255, 255, 255, 0.75);
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.template-button:hover {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: rgba(116, 89, 217, 0.3);
+
+    box-shadow:
+        0 11px 24px rgba(62, 48, 95, 0.11),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+    transform: translateY(-2px);
+}
+
+.template-button:active {
+    transform: scale(0.98);
+}
+
+.template-button.selected {
+    color: #5d49b0;
+    background: rgba(236, 230, 255, 0.95);
+    border-color: rgba(116, 89, 217, 0.45);
+
+    animation: templateSelected 0.45s ease;
+}
+
+.template-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+
+    background: rgba(244, 240, 255, 0.9);
+    border-radius: 12px;
+
+    font-size: 21px;
+}
+
+.template-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    min-width: 0;
+}
+
+.template-text strong {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.template-text small {
+    overflow: hidden;
+
+    color: #958da1;
+
+    font-size: 11px;
+    font-weight: 400;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.clear-button:disabled,
+.template-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+@keyframes templateSelected {
+    0% {
+        transform: scale(0.96);
+    }
+
+    60% {
+        transform: scale(1.03);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 480px) {
+    .template-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .template-button {
+        padding: 12px 13px;
+    }
 }

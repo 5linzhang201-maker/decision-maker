@@ -2,31 +2,79 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
     <title>帮我做决定</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <main class="container">
+    <main class="app-card">
+        <div class="brand-badge">
+            ✨ DECISION MAKER
+        </div>
+
         <h1>🎯 帮我做决定</h1>
 
-        <p class="description">
-            输入几个让你犹豫的选项，每行填写一个。
+        <p class="subtitle">
+            把让你纠结的选项写下来，剩下的交给随机和运气。
         </p>
 
-        <textarea id="optionsInput" rows="8">看电影
-出去散步
-打游戏
-看书
-做饭</textarea>
+        <section class="input-section">
+            <label for="optionsInput">
+                每行输入一个选项
+            </label>
 
-        <button id="decideButton">帮我决定</button>
+            <textarea
+                id="optionsInput"
+                placeholder="例如：&#10;看电影&#10;出去散步&#10;打游戏&#10;看书&#10;做饭"
+            ></textarea>
 
-        <section class="result-box">
-            <p>最终决定：</p>
-            <h2 id="result">等待选择</h2>
+            <div class="input-footer">
+                <span id="optionCount">
+                    0 个有效选项
+                </span>
+
+                <button
+                    id="clearButton"
+                    class="clear-button"
+                    type="button"
+                >
+                    清空
+                </button>
+            </div>
         </section>
+
+        <button
+            id="decideButton"
+            class="decide-button"
+            type="button"
+        >
+            帮我决定
+        </button>
+
+        <section class="result-card">
+            <div class="result-title">
+                <span class="status-dot"></span>
+                最终决定
+            </div>
+
+            <h2 id="result">
+                等待选择
+            </h2>
+
+            <p id="resultHint">
+                点击按钮，让选择变得简单一点。
+            </p>
+        </section>
+
+        <p class="shortcut-tip">
+            快捷键：Ctrl + Enter
+        </p>
     </main>
 
     <script src="script.js"></script>
